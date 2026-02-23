@@ -1,0 +1,250 @@
+:root {
+  --bg: #f4f7ff;
+  --surface: #ffffff;
+  --text: #18203a;
+  --muted: #5d678a;
+  --accent: #ff6b2d;
+  --accent-2: #223dca;
+  --border: #dfe4f6;
+}
+
+body.dark {
+  --bg: #0d1227;
+  --surface: #121a36;
+  --text: #e7ecff;
+  --muted: #a7b3dd;
+  --accent: #ff8b55;
+  --accent-2: #6f89ff;
+  --border: #29345d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  width: min(1080px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.hero {
+  background: radial-gradient(circle at top right, #ffe0d3 0%, transparent 40%),
+    radial-gradient(circle at top left, #d9e3ff 0%, transparent 35%);
+  padding-bottom: 2rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.hero-content {
+  padding: 2.5rem 0 3rem;
+}
+
+.hero-content h2 {
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  margin: 0.6rem 0;
+  max-width: 16ch;
+}
+
+.eyebrow {
+  color: var(--accent-2);
+  font-weight: 600;
+  margin: 0;
+}
+
+.hero-content p {
+  max-width: 62ch;
+  color: var(--muted);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1.4rem 0;
+}
+
+.button {
+  border: 0;
+  background: var(--accent);
+  color: white;
+  padding: 0.7rem 1rem;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button.ghost {
+  color: var(--accent-2);
+  background: transparent;
+  border: 1px solid var(--accent-2);
+}
+
+.countdown {
+  background: var(--surface);
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  border: 1px solid var(--border);
+  font-weight: 600;
+}
+
+section {
+  margin: 2.5rem auto;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.metrics article,
+.card,
+.schedule article,
+.register form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+}
+
+.metrics article {
+  text-align: center;
+  padding: 1rem;
+}
+
+.metrics h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--accent-2);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.tab {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--accent-2);
+  color: white;
+  border-color: var(--accent-2);
+}
+
+.schedule {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.schedule article {
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 1rem;
+}
+
+.schedule span {
+  font-weight: 700;
+  color: var(--accent-2);
+}
+
+.schedule h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.schedule p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+}
+
+.hidden {
+  display: none;
+}
+
+.speakers .grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.card {
+  padding: 1rem;
+}
+
+.card p {
+  color: var(--muted);
+  margin: 0.2rem 0 0;
+}
+
+.register form {
+  padding: 1rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+}
+
+.form-message {
+  margin: 0;
+  min-height: 1.2rem;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1rem 0 2rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
