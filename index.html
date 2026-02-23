@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>India AI Impact Summit 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <h1>India AI Impact Summit</h1>
+        <button id="themeToggle" class="button ghost" aria-label="Toggle dark mode">🌙 Theme</button>
+      </nav>
+      <div class="container hero-content">
+        <p class="eyebrow">New Delhi • 18–19 September 2026</p>
+        <h2>Accelerating Responsible AI for Bharat</h2>
+        <p>
+          Join leaders from policy, startups, research, and social sectors to shape how AI drives jobs,
+          inclusion, and public good across India.
+        </p>
+        <div class="hero-cta">
+          <a class="button" href="#register">Register Now</a>
+          <a class="button ghost" href="#agenda">View Agenda</a>
+        </div>
+        <div class="countdown" id="countdown" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container metrics" aria-label="Summit highlights">
+        <article>
+          <h3>2,500+</h3>
+          <p>Delegates</p>
+        </article>
+        <article>
+          <h3>120</h3>
+          <p>Speakers</p>
+        </article>
+        <article>
+          <h3>45</h3>
+          <p>Sessions</p>
+        </article>
+        <article>
+          <h3>20</h3>
+          <p>States represented</p>
+        </article>
+      </section>
+
+      <section class="container" id="agenda">
+        <div class="section-header">
+          <h2>Agenda Tracks</h2>
+          <div class="tabs" role="tablist" aria-label="Agenda days">
+            <button class="tab active" data-day="day1" role="tab" aria-selected="true">Day 1</button>
+            <button class="tab" data-day="day2" role="tab" aria-selected="false">Day 2</button>
+          </div>
+        </div>
+        <div class="schedule" id="day1" role="tabpanel">
+          <article>
+            <span>09:30</span>
+            <div>
+              <h3>Opening Keynote: India’s AI Vision 2030</h3>
+              <p>Government, industry, and academia alignment for national AI outcomes.</p>
+            </div>
+          </article>
+          <article>
+            <span>11:00</span>
+            <div>
+              <h3>AI for Agriculture & Climate Resilience</h3>
+              <p>Real-world deployments across irrigation, crop advisory, and supply chains.</p>
+            </div>
+          </article>
+          <article>
+            <span>14:00</span>
+            <div>
+              <h3>Startup Showcase</h3>
+              <p>Top founders presenting AI products for Bharat-scale impact.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="schedule hidden" id="day2" role="tabpanel">
+          <article>
+            <span>09:00</span>
+            <div>
+              <h3>Public Digital Infrastructure + AI</h3>
+              <p>Building trustworthy citizen-centric services using open ecosystems.</p>
+            </div>
+          </article>
+          <article>
+            <span>12:00</span>
+            <div>
+              <h3>Responsible AI Governance</h3>
+              <p>Risk controls, audits, and standards for high-impact sectors.</p>
+            </div>
+          </article>
+          <article>
+            <span>15:30</span>
+            <div>
+              <h3>Talent & Skilling for the AI Economy</h3>
+              <p>Roadmap for universities, vocational programs, and enterprise upskilling.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container speakers">
+        <h2>Featured Speakers</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Dr. Meera Iyer</h3>
+            <p>Chief Scientist, National AI Mission</p>
+          </article>
+          <article class="card">
+            <h3>Arjun Bhatia</h3>
+            <p>Founder, KisanMind AI</p>
+          </article>
+          <article class="card">
+            <h3>Sana Qureshi</h3>
+            <p>VP Policy, Digital Public Tech Forum</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container register" id="register">
+        <h2>Reserve Your Spot</h2>
+        <form id="registrationForm" novalidate>
+          <label>
+            Full Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Organization
+            <input type="text" name="organization" required />
+          </label>
+          <label>
+            Participation Type
+            <select name="type" required>
+              <option value="">Select one</option>
+              <option>Delegate</option>
+              <option>Startup Founder</option>
+              <option>Student</option>
+              <option>Media</option>
+            </select>
+          </label>
+          <button class="button" type="submit">Submit Registration</button>
+          <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer">
+        <p>© 2026 India AI Impact Summit</p>
+        <p>Contact: hello@indiaaiimpactsummit.in</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
